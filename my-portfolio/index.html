@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vyshnavi Chandupatla | Portfolio</title>
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Boxicons CSS for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <!-- ========================================
+     HEADER (NAVIGATION)
+    ======================================== -->
+    <header class="header">
+        <div class="container">
+            <a href="#home" class="logo">Vyshnavi<span>.</span></a>
+            
+            <!-- Mobile Menu Toggle -->
+            <i class='bx bx-menu nav-toggle' id="nav-toggle"></i>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========================================
+         HOME (HERO) SECTION
+        ======================================== -->
+        <section id="home">
+            <div class="container home-container reveal">
+                
+                <!-- Text Content -->
+                <div class="home-content">
+                    <h3 class="reveal reveal-delay-1">Hello, It's Me</h3>
+                    <h1 class="reveal reveal-delay-2">Chandupatla Vyshnavi</h1>
+                    <p class="reveal reveal-delay-3">And I'm a <span class="auto-type"></span></p>
+                    
+                    <div class="social-media reveal reveal-delay-4">
+                        <!-- TODO: Add your LinkedIn URL -->
+                        <a href="www.linkedin.com/in/vyshnavi-chandupatla" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                        <!-- TODO: Add your GitHub URL -->
+                        <a href="https://github.com/vyshnavi-05" target="_blank"><i class='bx bxl-github'></i></a>
+                        <!-- TODO: Add your HackerRank URL -->
+                        <a href="https://www.hackerrank.com/profile/vyshnavichandup1" target="_blank"><i class='bx bxl-hackerrank'></i></a>
+                    </div>
+                    
+                    <!-- 
+                    TODO: HOW TO ADD YOUR CV
+                    1. Save your resume (e.g., "Vyshnavi_Resume.pdf") in this same folder.
+                    2. Change the href="#" to your file's name.
+                    -->
+                    <a href="Vyshnavi_Resume.pdf" download class="btn reveal reveal-delay-4">Download CV</a>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- ========================================
+         ABOUT SECTION
+        ======================================== -->
+        <section id="about">
+            <div class="container reveal">
+                <h2 class="section-title">About <span>Me</span></h2>
+                
+                <div class="about-content">
+                    
+                    <!-- 1. Image Content (Left Side) -->
+                    <div class="about-img reveal reveal-delay-1">
+                        <!-- This will load your profile.jpg from the same folder -->
+                        <img src="profile.jpg" alt="Vyshnavi Chandupatla">
+                    </div>
+
+                    <!-- 2. Text Content (Right Side) -->
+                    <div class="about-text reveal reveal-delay-2">
+                        <h3>Computer Science Student</h3>
+                        <p>
+                            I am a passionate and results-driven Computer Science student at SR University with a strong foundation in C, Python,  and web technologies.
+                            I excel at transforming complex problems into functional, user-friendly applications.
+                        </p>
+                        <p>
+                            My project experience includes developing full-stack solutions like a Student Result Management System and interactive web games. I am a proven competitor,
+                            securing a Top 5 national rank at the SIH 24 Hackathon, and thrive in fast-paced, collaborative environments. I am eager to apply my technical skills and creative problem-solving
+                            to build innovative software solutions.
+                        </p>
+
+                        <!-- Tabbed Interface -->
+                        <div class="about-tabs">
+                            <p class="tab-links active-link" onclick="opentab('education')">Education</p>
+                            <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                            <p class="tab-links" onclick="opentab('certifications')">Certifications</p>
+                        </div>
+                        
+                        <!-- Education Tab -->
+                        <div class="tab-contents active-tab" id="education">
+                            <ul>
+                                <li>
+                                    <span>SR University (2022 - 2026)</span>
+                                    Bachelor of Technology in Computer Science | GPA: 9.1/10.0
+                                </li>
+                                <li>
+                                    <span>SR Edu Center (2020 - 2022)</span>
+                                    Intermediate Education | Percentage: 93%
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Experience/Hackathons Tab -->
+                        <div class="tab-contents" id="experience">
+                            <ul>
+                                <li>
+                                    <span>SIH 24 Grand Finale</span>
+                                    Top 5 National Rank. Developed SkillVoice, a voice-controlled educational game.
+                                </li>
+                                <li>
+                                    <span>ANVESHAN South Zone Finale</span>
+                                    Participated in AIU's international hackathon, working on a Mental Health AI project.
+                                </li>
+                                <li>
+                                    <span>12-Hour Programming Hackathon</span>
+                                    Applied advanced coding techniques to solve complex challenges under pressure.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Certifications Tab -->
+                        <div class="tab-contents" id="certifications">
+                            <ul>
+                                <li>
+                                    <span>Data Structures and Algorithms</span>
+                                    Issued: Oct 2023
+                                </li>
+                                <li>
+                                    <span>CISCO | CCNA: Introduction to networks</span>
+                                    Issued: Mar 2024
+                                </li>
+                                <li>
+                                    <span>CISCO | Data Analytics Essentials</span>
+                                    Issued: Dec 2024
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ========================================
+         SKILLS SECTION
+        ======================================== -->
+        <!-- ========================================
+         SKILLS SECTION (NEW LAYOUT)
+        ======================================== -->
+        <section id="skills">
+            <div class="container reveal">
+                <h2 class="section-title">My <span>Skills</span></h2>
+                
+                <!-- Group 1: Languages -->
+                <h3 class="skills-subtitle">Languages</h3>
+                <div class="skills-logo-grid">
+                    <div class="skill-logo-card reveal reveal-delay-1">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C Language">
+                        <p>C</p>
+                    </div>
+                    <div class="skill-logo-card reveal reveal-delay-2">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                        <p>Python</p>
+                    </div>
+                    <div class="skill-logo-card reveal reveal-delay-3">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                        <p>Java</p>
+                    </div>
+                </div>
+
+                <!-- Group 2: Web Programming -->
+                <h3 class="skills-subtitle">Web Programming</h3>
+                <div class="skills-logo-grid">
+                    <div class="skill-logo-card reveal reveal-delay-1">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+                        <p>HTML</p>
+                    </div>
+                    <div class="skill-logo-card reveal reveal-delay-2">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+                        <p>CSS</p>
+                    </div>
+                    <div class="skill-logo-card reveal reveal-delay-3">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                        <p>JavaScript</p>
+                    </div>
+                    <div class="skill-logo-card reveal reveal-delay-4">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular.js">
+                        <p>Angular.js</p>
+                    </div>
+                </div>
+
+                <!-- Group 3: DataBases -->
+                <h3 class="skills-subtitle">DataBases</h3>
+                <div class="skills-logo-grid">
+                    <div class="skill-logo-card reveal reveal-delay-1">
+                        <!-- Using Oracle logo for "SQL" based on your goal image -->
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="SQL">
+                        <p>SQL</p>
+                    </div>
+                    <div class="skill-logo-card reveal reveal-delay-2">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+                        <p>MySQL</p>
+                    </div>
+                </div>
+
+                <!-- Group 4: Tools & Technologies -->
+                <h3 class="skills-subtitle">Tools & Technologies</h3>
+                <div class="skills-logo-grid">
+                    <!-- Added 'invert-logo' class to make the black GitHub logo visible -->
+                    <div class="skill-logo-card reveal reveal-delay-1 invert-logo">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+                        <p>GitHub</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================
+         PROJECTS SECTION
+        ======================================== -->
+        <section id="projects">
+            <div class="container reveal">
+                <h2 class="section-title">My <span>Projects</span></h2>
+                <div class="projects-list">
+
+                    <!-- Project 1 -->
+                    <div class="project-card reveal reveal-delay-1">
+                        
+                        <div class="project-card-content">
+                            <h3>Stack 'n' Win Game</h3>
+                            <p class="project-tech">HTML | CSS | JavaScript</p>
+                            <p>A web-based strategy game with Player vs Player and Player vs Computer modes, featuring animated UI and game state tracking.</p>
+                            <div class="project-links">
+                                <!-- TODO: Add your project's GitHub link -->
+                                <a href="https://github.com/vyshnavi-05/Stack-n-Win" target="_blank"><i class='bx bxl-github'></i></a>
+                                <!-- TODO: Add your project's live demo link -->
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card reveal reveal-delay-2">
+                        
+                        <div class="project-card-content">
+                            <h3>Student Result System</h3>
+                            <p class="project-tech">Angular.js | JDBC | Tomcat</p>
+                            <p>A full-stack system for managing student records, including data insertion, updating, deletion, and display via a front-end.</p>
+                            <div class="project-links">
+                                <!-- TODO: Add your project's GitHub link -->
+                                <a href="https://github.com/vyshnavi-05/Student_Result_Management_System" target="_blank"><i class='bx bxl-github'></i></a>
+                                <!-- TODO: Add your project's live demo link -->
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+            
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+         ACHIEVEMENTS SECTION
+        ======================================== -->
+        <section id="achievements">
+            <div class="container reveal">
+                <h2 class="section-title">My <span>Achievements</span></h2>
+                <div class="achievements-list">
+                    
+                    <div class="achievement-card reveal reveal-delay-1">
+                        <i class='bx bxs-trophy'></i>
+                        <div>
+                            <h3>SIH 24 Grand Finale - Top 5</h3>
+                            <p>Secured a top 5 national position (out of 150+ teams) for our project, SkillVoice.</p>
+                        </div>
+                    </div>
+
+                    <div class="achievement-card reveal reveal-delay-2">
+                        <i class='bx bxs-brain'></i>
+                        <div>
+                            <h3>ANVESHAN South Zone Finale</h3>
+                            <p>Participated in AIU's international hackathon, developing a project focused on Mental Health AI.</p>
+                        </div>
+                    </div>
+
+                    <div class="achievement-card reveal reveal-delay-3">
+                        <i class='bx bx-laptop'></i>
+                        <div>
+                            <h3>12-Hour Programming Hackathon</h3>
+                            <p>Competed in an intense 12-hour hackathon, applying advanced coding techniques to solve complex challenges.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+         CONTACT SECTION
+        ======================================== -->
+        <section id="contact">
+            <div class="container reveal">
+                <h2 class="section-title">Contact <span>Me</span></h2>
+                
+                <div class="contact-content">
+                    <p>I'm currently open to new opportunities and collaborations. Feel free to reach out!</p>
+                    
+                    <div class="contact-info">
+                        <div class="reveal reveal-delay-1">
+                            <i class='bx bxs-envelope'></i>
+                            <a href="mailto:vyshnavichandupatla5@gmail.com">vyshnavichandupatla5@gmail.com</a>
+                        </div>
+                        <div class="reveal reveal-delay-2">
+                            <i class='bx bxs-phone'></i>
+                            <a href="tel:+919063052758">+91 9063052758</a>
+                        </div>
+                    </div>
+
+                    <div class="social-media reveal reveal-delay-3">
+                        <!-- TODO: Add your LinkedIn URL -->
+                        <a href="https://www.linkedin.com/in/vyshnavi-chandupatla" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                        <!-- TODO: Add your GitHub URL -->
+                        <a href="https://github.com/vyshnavi-05" target="_blank"><i class='bx bxl-github'></i></a>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================
+     FOOTER
+    ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <p>Copyright &copy; 2024 by Vyshnavi Chandupatla. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- ========================================
+     JAVASCRIPT
+    ======================================== -->
+    
+    <!-- Typed.js for the auto-typing effect -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    
+    <!-- Link to your JS file -->
+    <script src="script.js"></script>
+</body>
+</html>
+
